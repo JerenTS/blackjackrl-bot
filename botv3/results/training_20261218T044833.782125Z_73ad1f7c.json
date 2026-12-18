@@ -1,0 +1,44 @@
+{
+  "trained_at_utc": "2026-12-18T04:48:33.781944+00:00",
+  "episodes": 100000,
+  "evaluation_shoes": 250,
+  "seed": 0,
+  "evaluation_method": "paired starting shoes; count persists until cut-card reshuffle",
+  "initial_wager_units": 1,
+  "q_learning": {
+    "shoes": 250,
+    "rounds": 10626,
+    "wins": 4339,
+    "losses": 5388,
+    "ties": 899,
+    "total_reward": -1073.0,
+    "win_rate": 0.4083380387728214,
+    "loss_rate": 0.5070581592320723,
+    "tie_rate": 0.08460380199510634,
+    "average_reward_per_round": -0.10097873141351402,
+    "average_reward_per_shoe": -4.292,
+    "mean_of_shoe_average_rewards": -0.1001026798469176,
+    "average_rounds_per_shoe": 42.504
+  },
+  "standard_strategy": {
+    "shoes": 250,
+    "rounds": 10639,
+    "wins": 4652,
+    "losses": 5084,
+    "ties": 903,
+    "total_reward": 20.0,
+    "win_rate": 0.4372591408967008,
+    "loss_rate": 0.4778644609455776,
+    "tie_rate": 0.08487639815772159,
+    "average_reward_per_round": 0.0018798759281887394,
+    "average_reward_per_shoe": 0.08,
+    "mean_of_shoe_average_rewards": 0.002691407566787973,
+    "average_rounds_per_shoe": 42.556
+  },
+  "paired_comparison": {
+    "q_learning_better_shoes": 79,
+    "standard_strategy_better_shoes": 170,
+    "equal_shoes": 1,
+    "mean_q_learning_minus_standard_reward_per_shoe": -0.10279408741370567
+  }
+}

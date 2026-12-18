@@ -1,0 +1,31 @@
+{
+  "trained_at_utc": "2026-12-18T03:59:36.142130+00:00",
+  "episodes": 10000000,
+  "evaluation_hands": 10000,
+  "seed": 0,
+  "evaluation": {
+    "q_learning": {
+      "wins": 4261,
+      "losses": 4828,
+      "ties": 911,
+      "win_rate": 0.4261,
+      "loss_rate": 0.4828,
+      "tie_rate": 0.0911,
+      "average_reward_per_hand": -0.0567
+    },
+    "basic_strategy": {
+      "wins": 4346,
+      "losses": 4718,
+      "ties": 936,
+      "win_rate": 0.4346,
+      "loss_rate": 0.4718,
+      "tie_rate": 0.0936,
+      "average_reward_per_hand": -0.0372
+    },
+    "paired_comparison": {
+      "q_learning_better_hands": 375,
+      "basic_strategy_better_hands": 466,
+      "equal_hands": 9159
+    }
+  }
+}
