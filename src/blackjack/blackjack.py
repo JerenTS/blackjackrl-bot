@@ -1,3 +1,5 @@
+# Sourced from https://www.geeksforgeeks.org/python/blackjack-console-game-using-python/
+
 import random
 
 card_categories = ['♥', '♦', '♣', '♠']

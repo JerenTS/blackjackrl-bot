@@ -12,3 +12,7 @@ So far I have completed the actual game with some help from AI when i've gotten 
 As far as experiments go I haven't completed any besides playing about 20 hands of the completed game but hopefully I will have trained the bot to be a blackjack master by Saturday night and maybe if I can also figure it out I'll make the current game keep a "real" deck of cards and I'll try and get the bot to learn how to count cards (cheat). Also not entirely sure what that would look like but that is for the future.
 
 As for the poster and and written report I should have that done by Tuesday, if not sooner if I don't choose to pursue the counting cards idea. 
+
+
+python -m unittest discover -s tests -p "test_botv5.py"
+python -m botv5.train_q_learning --episodes 100000 --evaluation-shoes 1000 --max-bet 4

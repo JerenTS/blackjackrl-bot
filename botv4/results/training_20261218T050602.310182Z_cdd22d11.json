@@ -1,0 +1,53 @@
+{
+  "trained_at_utc": "2026-12-18T05:06:02.310098+00:00",
+  "episodes_before_run": 1100000,
+  "episodes_this_run": 100000,
+  "episodes_trained_total": 1200000,
+  "evaluation_shoes": 250,
+  "seed": 0,
+  "checkpoint_path": "/workspaces/blackjackrl-bot/botv4/q_table.json",
+  "max_bet_units": 4,
+  "betting_spread": "1u below TC 2; 2u at TC 2; 4u at TC 3; min(8u, 4u) at TC 4+",
+  "q_learning": {
+    "shoes": 250,
+    "rounds": 10460,
+    "wins": 4469,
+    "losses": 5047,
+    "ties": 944,
+    "total_reward": -797.5,
+    "initial_wager_units": 14842,
+    "win_rate": 0.4272466539196941,
+    "loss_rate": 0.48250478011472275,
+    "tie_rate": 0.09024856596558317,
+    "average_reward_per_round": -0.07624282982791587,
+    "average_reward_per_initial_wager": -0.05373265058617437,
+    "average_reward_per_shoe": -3.19,
+    "mean_of_shoe_average_rewards": -0.0752003829818634,
+    "mean_of_shoe_average_returns_per_initial_wager": -0.04151484622077611,
+    "average_rounds_per_shoe": 41.84
+  },
+  "standard_strategy": {
+    "shoes": 250,
+    "rounds": 10639,
+    "wins": 4652,
+    "losses": 5084,
+    "ties": 903,
+    "total_reward": 20.0,
+    "initial_wager_units": 10639,
+    "win_rate": 0.4372591408967008,
+    "loss_rate": 0.4778644609455776,
+    "tie_rate": 0.08487639815772159,
+    "average_reward_per_round": 0.0018798759281887394,
+    "average_reward_per_initial_wager": 0.0018798759281887394,
+    "average_reward_per_shoe": 0.08,
+    "mean_of_shoe_average_rewards": 0.002691407566787973,
+    "mean_of_shoe_average_returns_per_initial_wager": 0.002691407566787973,
+    "average_rounds_per_shoe": 42.556
+  },
+  "paired_comparison": {
+    "q_learning_better_shoes": 113,
+    "standard_strategy_better_shoes": 134,
+    "equal_shoes": 3,
+    "mean_q_learning_minus_standard_return_per_initial_wager": -0.04420625378756406
+  }
+}
