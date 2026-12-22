@@ -1,3 +1,5 @@
+# Written with copilot
+
 """Train and evaluate a tabular Q-learning blackjack player."""
 
 import argparse

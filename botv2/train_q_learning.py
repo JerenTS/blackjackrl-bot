@@ -1,3 +1,4 @@
+# Written with copilot
 """Train Q-learning on the six-deck environment and compare it to basic strategy."""
 
 import argparse

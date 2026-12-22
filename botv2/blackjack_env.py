@@ -1,3 +1,4 @@
+# Written with copilot
 """Six-deck blackjack environment with common casino rules."""
 
 import random

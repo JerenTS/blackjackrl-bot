@@ -1,3 +1,4 @@
+# Written with copilot
 """Train a wager-independent Q policy with a basic-strategy prior."""
 
 import argparse

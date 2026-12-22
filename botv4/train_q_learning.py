@@ -1,3 +1,4 @@
+# Written with copilot
 """Resume Q-learning from checkpoints and evaluate over complete shoe sessions."""
 
 import argparse

@@ -1,3 +1,4 @@
+# Written with copilot
 """A small, headless blackjack environment for reinforcement learning."""
 
 import random
